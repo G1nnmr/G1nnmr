@@ -4,7 +4,7 @@
     <td valign="top" width="65%">
       <h3>🛠️💻 <b>Computer Engineer | IT Networking & AI Automation </b></h3>
       <p>
-        Hi there! I design resilient <b>networks</b> and <b>automate workflows</b> so critical systems stay fast, responsive, and resilient setups—whether that means configuring rock-           solid routing or automating repetitive operations with AI.
+        Hi there! I focus on dependable <b>networks</b> and <b>automate workflows</b> so critical systems stay fast, responsive, and resilient.
       </p>
       <p>
         Always learning, always building—welcome to my GitHub! 🚀
