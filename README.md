@@ -2,7 +2,7 @@
 <table border="0">
   <tr>
     <td valign="top" width="65%">
-      <h3>🛠️💻 <b>Computer Engineer | IT Networking & AI Automation </b></h3>
+      <h3>⚙️💻 <b>Computer Engineer | IT Networking & AI Automation </b></h3>
       <p>
         Hi there! I focus on dependable <b>networks</b> and <b>automate workflows</b> so critical systems stay fast, responsive, and resilient.
       </p>
