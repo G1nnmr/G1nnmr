@@ -25,9 +25,6 @@
 
 ---
 
-###  Fun Fact:
-I enjoy finding ways to make hardware and software talk to each other more efficiently—whether it's an automated system or a secure network node.
-
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/glennmaramor) 
 
