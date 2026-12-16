@@ -2,15 +2,12 @@
 <table border="0">
   <tr>
     <td valign="top" width="65%">
-      <h3>🛠️💻 <b>Computer Engineer | Networking & AI Automation Enthusiast</b></h3>
+      <h3>🛠️💻 <b>Computer Engineer | IT Networking & AI Automation </b></h3>
       <p>
-        I engineer dependable, high-performance infrastructure in <b>IT Networking</b> and 
-        <b>AI-Driven Automation</b>. Driven by an end-to-end engineering mindset, I design fault-tolerant systems and automated workflows that 
-        eliminate downtime, streamline operations, and keep critical hardware responsive.
+        Hi there! I design resilient <b>networks</b> and <b>automate workflows<b/> so critical systems stay fast, responsive, and resilient setups—whether that means configuring rock-           solid routing or automating repetitive operations with AI.
       </p>
       <p>
-        Always curious, hands-on, and focused on turning complex systems into clean, 
-        reliable architectures. Welcome to my corner of GitHub!
+        Always learning, always building—welcome to my GitHub! 🚀
       </p>
     </td>
     <td align="center" valign="top" width="35%">
@@ -21,11 +18,10 @@
 
 ---
 
-### 🎯 What I'm Focused On:
-* **🌐 Networking:** Designing scalable enterprise topologies and troubleshooting complex routing.
-* **🤖 Automation:** Developing AI automation to perform routine tasks and streamline workflows.
-* **🛡️ Security:** Deep-diving into **Network Security** and infrastructure protection.
-* **🛠  IoT & Embedded:** ESP32, Arduino, Raspbery Pi, and Computer Vision.
+### 🎯 Current Focus
+- **🌐 Networking:** Building scalable topologies and troubleshooting routing & switching.
+- **🤖 AI Automation:** Automating repetitive tasks to keep workflows fast and smooth.
+- **🛡️ Security:** Strengthening network defenses and hardening infrastructure.
 
 ---
 
